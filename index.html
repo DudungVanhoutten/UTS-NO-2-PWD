@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>UTS Pemrograman Web Dasar - Nomor 2</title>
+  <style>
+    body {
+      background-color: yellow;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      text-align: center;
+      padding-top: 10px;
+    }
+
+    .header img {
+      width: 80px;
+      height: auto;
+    }
+
+    .judul {
+      color: blue;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .alamat {
+      color: red;
+      font-size: 18px;
+      animation: jalan 3s infinite alternate ease-in-out;
+      display: inline-block;
+    }
+
+    @keyframes jalan {
+      from { transform: translateX(-80px); }
+      to { transform: translateX(80px); }
+    }
+
+    hr {
+      height: 5px;
+      background-color: blue;
+      border: none;
+      margin: 10px auto 20px;
+      width: 90%;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin: 0 auto 20px;
+      width: 60%;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 6px 10px;
+      font-size: 16px;
+    }
+
+    .tombol {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 25px;
+    }
+
+    button {
+      padding: 8px 16px;
+      background-color: lightgray;
+      border: 1px solid gray;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: silver;
+    }
+
+    .konten {
+      width: 60%;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .kolom {
+      margin-bottom: 20px;
+    }
+
+    .kolom h4 {
+      margin: 5px 0;
+    }
+
+    .footer {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="UNINDRA-removebg-preview.png" alt="Logo UNINDRA">
+    <div class="judul">UNIVERSITAS INDRAPRASTA PGRI (UNINDRA)</div>
+    <div class="alamat">Jl. Nangka No.58 Tanjung Barat - Jaksel</div>
+  </div>
+
+  <hr>
+
+  <table>
+    <tr>
+      <td><b>Nama</b></td>
+      <td>:</td>
+      <td>Muhammad Fathi Agung Adhitya Satriadi</td>
+    </tr>
+    <tr>
+      <td><b>NPM</b></td>
+      <td>:</td>
+      <td>202433500248</td>
+    </tr>
+  </table>
+
+  <div class="tombol">
+    <button>SIMPAN</button>
+  </div>
+
+  <div class="konten">
+    <div class="kolom">
+      <h4>FIIK :</h4>
+      <ol type="A">
+        <li>Informatika</li>
+        <li>Teknik Arsitektur</li>
+        <li>Teknik Industri</li>
+      </ol>
+    </div>
+
+    <div class="kolom">
+      <h4>MIPA :</h4>
+      <ol type="I">
+        <li>Matematika</li>
+        <li>Fisika</li>
+        <li>Biologi</li>
+      </ol>
+    </div>
+  </div>
+
+
+</body>
+</html>
